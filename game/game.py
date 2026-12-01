@@ -57,9 +57,7 @@ class Game(GameLoopTemplate):
                     self.saved_state = self.facade.save_state()
                     continue
 
-                # Снимок: восстановление.
                 if event.key == pygame.K_F9:
-                    self.facade.restore_from_event_log()
                     if self.saved_state is not None:
                         self.facade.restore_state(
                             self.saved_state

@@ -5,6 +5,8 @@ from Model.snake import GRID_SIZE, Snake, SnakeSegment
 from Factory.apple_factory import AppleCreator
 from Patterns.game_composite import GameGroup
 from Controller.input_adapter import InputAdapter
+from score_repository import JsonScoreRepository
+from .game_memento import GameMemento
 
 from Factory.snake_segment_factory import SnakeSegmentFactory
 from Patterns.render_proxy import RenderProxy
@@ -35,12 +37,14 @@ class GameFacade:
 
         self.input_adapter = InputAdapter(self.snake)
 
-        # Компоненты паттерна Event Sourcing.
+        self.score_repository = JsonScoreRepository()
+        self.score = 0
+        self.best_score = self.score_repository.get_best_score()
+
         self.event_store = EventStore()
         self.game_id = create_game_id()
         self.score = 0
 
-        # Записываем начальное состояние новой игры.
         self._record_event(
             "GameStarted",
             {
@@ -97,6 +101,43 @@ class GameFacade:
                 {"direction": new_direction}
             )
 
+    def restore_state(self, memento):
+        """Восстанавливает состояние игры из снимка."""
+
+        self.snake.length = memento.snake_length
+
+        self.snake.direction = memento.direction
+        self.snake.next_direction = memento.next_direction
+
+        self.snake.segments = [
+            SnakeSegment(self.snake, position)
+            for position in memento.snake_positions
+        ]
+
+        self.apple._game_object.position = (
+            memento.apple_position
+        )
+
+        self.score = memento.score
+
+
+    def save_state(self):
+        """Создаёт снимок текущего состояния игры."""
+
+        snake_positions = [
+            segment.position
+            for segment in self.snake.segments
+        ]
+
+        return GameMemento( 
+            snake_positions=snake_positions,
+            snake_length=self.snake.length,
+            direction=self.snake.direction,
+            next_direction=self.snake.next_direction,
+            apple_position=self.apple.position,
+            score=self.score
+        )
+
     def update(self):
         """Обновляет состояние игровых объектов и записывает события."""
 
@@ -130,12 +171,16 @@ class GameFacade:
         else:
             self._record_event("SnakeMoved", movement_data)
 
-        # Проверяем, съела ли змейка яблоко.
         if self.snake.get_head_position() == self.apple.position:
             self.snake.length += 1
+
             self.score += getattr(self.apple, "points", 1)
 
-            # Перемещаем яблоко в свободную клетку.
+            if self.score > self.best_score:
+                self.best_score = self.score
+                self.score_repository.save_best_score(self.best_score)
+
+            self.apple = self.apple.clone()
             self.apple.randomize_position()
 
             while self.apple.position in [
@@ -143,16 +188,6 @@ class GameFacade:
             ]:
                 self.apple.randomize_position()
 
-            self._record_event(
-                "AppleEaten",
-                {
-                    "apple_position": self.apple.position,
-                    "snake_length": self.snake.length,
-                    "score": self.score
-                }
-            )
-
-        # Отрисовка игрового экрана.
         self.system.screen.fill(BOARD_BACKGROUND_COLOR)
 
         snake_group = GameGroup()
@@ -171,29 +206,3 @@ class GameFacade:
         self.apple.draw(self.system.screen)
 
         pygame.display.update()
-
-    def restore_from_event_log(self):
-        """Восстанавливает состояние игры из журнала событий."""
-
-        events = self.event_store.get_events(self.game_id)
-
-        if not events:
-            return
-
-        snapshot = EventReplayer.replay(events)
-
-        if not snapshot.snake_positions:
-            return
-
-        self.snake.segments = [
-            SnakeSegment(self.snake, position)
-            for position in snapshot.snake_positions
-        ]
-
-        self.snake.length = snapshot.snake_length
-        self.snake.direction = snapshot.direction
-        self.snake.next_direction = snapshot.next_direction
-        self.snake.position = snapshot.snake_positions[0]
-
-        self.apple._game_object.position = snapshot.apple_position
-        self.score = snapshot.score

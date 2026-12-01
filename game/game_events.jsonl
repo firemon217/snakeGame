@@ -1,0 +1,498 @@
+{"event_type": "GameStarted", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "snake_length": 1, "apple_position": [520, 160], "score": 0}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[0, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[20, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, 1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 260]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 280]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 300]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 320]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 340]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 360]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 380]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 400]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 420]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 440]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 460]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 0]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 20]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 40]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[60, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[80, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[100, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[120, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[160, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[180, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 40]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, 1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 60]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 80]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 100]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 120]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 160]], "direction": [0, 1], "next_direction": null, "snake_length": 1}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[220, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[240, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[260, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[280, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[480, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[500, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[520, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[540, 160], [520, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 160], [540, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, 1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 180], [560, 160]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 200], [560, 180]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 220], [560, 200]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 240], [560, 220]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 260], [560, 240]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 280], [560, 260]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 300], [560, 280]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [-1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[540, 300], [560, 300]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[520, 300], [540, 300]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[500, 300], [520, 300]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[480, 300], [500, 300]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 300], [480, 300]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, -1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 280], [460, 300]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 260], [460, 280]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 240], [460, 260]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 220], [460, 240]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 200], [460, 220]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 180], [460, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 160], [460, 180]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 140], [460, 160]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 120], [460, 140]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 100], [460, 120]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 80], [460, 100]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 60], [460, 80]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 40], [460, 60]], "direction": [0, -1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 20], [460, 40], [460, 60]], "direction": [0, -1], "next_direction": null, "snake_length": 3}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [-1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 20], [460, 20], [460, 40]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 20], [440, 20], [460, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 20], [420, 20], [440, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 20], [400, 20], [420, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 20], [380, 20], [400, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 20], [360, 20], [380, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 20], [340, 20], [360, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 20], [320, 20], [340, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[280, 20], [300, 20], [320, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[260, 20], [280, 20], [300, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[240, 20], [260, 20], [280, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[220, 20], [240, 20], [260, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 20], [220, 20], [240, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[180, 20], [200, 20], [220, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[160, 20], [180, 20], [200, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 20], [160, 20], [180, 20]], "direction": [-1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, 1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 40], [140, 20], [160, 20]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 60], [140, 40], [140, 20]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 80], [140, 60], [140, 40]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 100], [140, 80], [140, 60]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 120], [140, 100], [140, 80]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 140], [140, 120], [140, 100]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 160], [140, 140], [140, 120]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 180], [140, 160], [140, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 200], [140, 180], [140, 160]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 220], [140, 200], [140, 180]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 240], [140, 220], [140, 200]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 260], [140, 240], [140, 220]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 280], [140, 260], [140, 240]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 300], [140, 280], [140, 260]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 320], [140, 300], [140, 280]], "direction": [0, 1], "next_direction": null, "snake_length": 3}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[160, 320], [140, 320], [140, 300]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[180, 320], [160, 320], [140, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 320], [180, 320], [160, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[220, 320], [200, 320], [180, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[240, 320], [220, 320], [200, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[260, 320], [240, 320], [220, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[280, 320], [260, 320], [240, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 320], [280, 320], [260, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 320], [300, 320], [280, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 320], [320, 320], [300, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 320], [340, 320], [320, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 320], [360, 320], [340, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 320], [380, 320], [360, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 320], [400, 320], [380, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 320], [420, 320], [400, 320]], "direction": [1, 0], "next_direction": null, "snake_length": 3}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, -1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 300], [440, 320], [420, 320]], "direction": [0, -1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 280], [440, 300], [440, 320]], "direction": [0, -1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 260], [440, 280], [440, 300]], "direction": [0, -1], "next_direction": null, "snake_length": 3}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 240], [440, 260], [440, 280], [440, 300]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 220], [440, 240], [440, 260], [440, 280]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 200], [440, 220], [440, 240], [440, 260]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [-1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 200], [440, 200], [440, 220], [440, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 200], [420, 200], [440, 200], [440, 220]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 200], [400, 200], [420, 200], [440, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 200], [380, 200], [400, 200], [420, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 200], [360, 200], [380, 200], [400, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 200], [340, 200], [360, 200], [380, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, -1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 180], [320, 200], [340, 200], [360, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 160], [320, 180], [320, 200], [340, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 140], [320, 160], [320, 180], [320, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 120], [320, 140], [320, 160], [320, 180]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 120], [320, 120], [320, 140], [320, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 120], [340, 120], [320, 120], [320, 140]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 120], [360, 120], [340, 120], [320, 120]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 120], [380, 120], [360, 120], [340, 120]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 120], [400, 120], [380, 120], [360, 120]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 120], [420, 120], [400, 120], [380, 120]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, 1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 140], [440, 120], [420, 120], [400, 120]], "direction": [0, 1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 160], [440, 140], [440, 120], [420, 120]], "direction": [0, 1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 180], [440, 160], [440, 140], [440, 120]], "direction": [0, 1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 200], [440, 180], [440, 160], [440, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 4}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [-1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 200], [440, 200], [440, 180], [440, 160]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 200], [420, 200], [440, 200], [440, 180]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 200], [400, 200], [420, 200], [440, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 200], [380, 200], [400, 200], [420, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 200], [360, 200], [380, 200], [400, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 200], [340, 200], [360, 200], [380, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 200], [320, 200], [340, 200], [360, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, -1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 180], [300, 200], [320, 200], [340, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 160], [300, 180], [300, 200], [320, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 140], [300, 160], [300, 180], [300, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 4}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 140], [300, 140], [300, 160], [300, 180]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 140], [320, 140], [300, 140], [300, 160]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 140], [340, 140], [320, 140], [300, 140]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 140], [360, 140], [340, 140], [320, 140]], "direction": [1, 0], "next_direction": null, "snake_length": 4}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 140], [380, 140], [360, 140], [340, 140], [320, 140]], "direction": [1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 140], [400, 140], [380, 140], [360, 140], [340, 140]], "direction": [1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 140], [420, 140], [400, 140], [380, 140], [360, 140]], "direction": [1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 140], [440, 140], [420, 140], [400, 140], [380, 140]], "direction": [1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [0, 1]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 160], [460, 140], [440, 140], [420, 140], [400, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 180], [460, 160], [460, 140], [440, 140], [420, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 200], [460, 180], [460, 160], [460, 140], [440, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 220], [460, 200], [460, 180], [460, 160], [460, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 240], [460, 220], [460, 200], [460, 180], [460, 160]], "direction": [0, 1], "next_direction": null, "snake_length": 5}}
+{"event_type": "DirectionChanged", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"direction": [-1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 240], [460, 240], [460, 220], [460, 200], [460, 180]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 240], [440, 240], [460, 240], [460, 220], [460, 200]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[400, 240], [420, 240], [440, 240], [460, 240], [460, 220]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[380, 240], [400, 240], [420, 240], [440, 240], [460, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[360, 240], [380, 240], [400, 240], [420, 240], [440, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[340, 240], [360, 240], [380, 240], [400, 240], [420, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[320, 240], [340, 240], [360, 240], [380, 240], [400, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[300, 240], [320, 240], [340, 240], [360, 240], [380, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[280, 240], [300, 240], [320, 240], [340, 240], [360, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[260, 240], [280, 240], [300, 240], [320, 240], [340, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[240, 240], [260, 240], [280, 240], [300, 240], [320, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[220, 240], [240, 240], [260, 240], [280, 240], [300, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[200, 240], [220, 240], [240, 240], [260, 240], [280, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[180, 240], [200, 240], [220, 240], [240, 240], [260, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[160, 240], [180, 240], [200, 240], [220, 240], [240, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[140, 240], [160, 240], [180, 240], [200, 240], [220, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[120, 240], [140, 240], [160, 240], [180, 240], [200, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[100, 240], [120, 240], [140, 240], [160, 240], [180, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[80, 240], [100, 240], [120, 240], [140, 240], [160, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[60, 240], [80, 240], [100, 240], [120, 240], [140, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[40, 240], [60, 240], [80, 240], [100, 240], [120, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[20, 240], [40, 240], [60, 240], [80, 240], [100, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[0, 240], [20, 240], [40, 240], [60, 240], [80, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[620, 240], [0, 240], [20, 240], [40, 240], [60, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[600, 240], [620, 240], [0, 240], [20, 240], [40, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[580, 240], [600, 240], [620, 240], [0, 240], [20, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[560, 240], [580, 240], [600, 240], [620, 240], [0, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[540, 240], [560, 240], [580, 240], [600, 240], [620, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[520, 240], [540, 240], [560, 240], [580, 240], [600, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[500, 240], [520, 240], [540, 240], [560, 240], [580, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[480, 240], [500, 240], [520, 240], [540, 240], [560, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[460, 240], [480, 240], [500, 240], [520, 240], [540, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[440, 240], [460, 240], [480, 240], [500, 240], [520, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "SnakeMoved", "game_id": "4eff32fe-cedb-4fba-9be2-7e416d39418b", "data": {"snake_positions": [[420, 240], [440, 240], [460, 240], [480, 240], [500, 240]], "direction": [-1, 0], "next_direction": null, "snake_length": 5}}
+{"event_type": "GameStarted", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "snake_length": 1, "apple_position": [120, 80], "score": 0}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[0, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[20, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[40, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[80, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[100, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[120, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[140, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[160, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "DirectionChanged", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"direction": [0, -1]}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 220]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 200]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 180]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 160]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 140]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 120]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 100]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 80]], "direction": [0, -1], "next_direction": null, "snake_length": 1}}
+{"event_type": "DirectionChanged", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"direction": [-1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[160, 80]], "direction": [-1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[140, 80]], "direction": [-1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[120, 80]], "direction": [-1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[100, 80], [120, 80]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[80, 80], [100, 80]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 80], [80, 80]], "direction": [-1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "DirectionChanged", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"direction": [0, 1]}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 100], [60, 80]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 120], [60, 100]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 140], [60, 120]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 160], [60, 140]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 180], [60, 160]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 200], [60, 180]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 220], [60, 200]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 240], [60, 220]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 260], [60, 240]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[60, 280], [60, 260]], "direction": [0, 1], "next_direction": null, "snake_length": 2}}
+{"event_type": "DirectionChanged", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"direction": [1, 0]}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[80, 280], [60, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[100, 280], [80, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[120, 280], [100, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[140, 280], [120, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[160, 280], [140, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[180, 280], [160, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[200, 280], [180, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[220, 280], [200, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[240, 280], [220, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[260, 280], [240, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[280, 280], [260, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[300, 280], [280, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[320, 280], [300, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[340, 280], [320, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[360, 280], [340, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[380, 280], [360, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[400, 280], [380, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[420, 280], [400, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[440, 280], [420, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[460, 280], [440, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[480, 280], [460, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "SnakeMoved", "game_id": "e10bbaaf-1be2-428a-89c8-69db17eabf1c", "data": {"snake_positions": [[500, 280], [480, 280]], "direction": [1, 0], "next_direction": null, "snake_length": 2}}
+{"event_type": "GameStarted", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "snake_length": 1, "apple_position": [40, 260], "score": 0}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[0, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[20, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[40, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[60, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[80, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[100, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[120, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[140, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[160, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[180, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[200, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[220, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[240, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[260, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[280, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[300, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "0a1aaa38-facf-42c6-9450-0135f4327e6a", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "GameStarted", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "snake_length": 1, "apple_position": [0, 140], "score": 0}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[0, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[20, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[40, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[60, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[80, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[100, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[120, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[140, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[160, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[180, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[200, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[220, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[240, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[260, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[280, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[300, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[0, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[20, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[40, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[60, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[80, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[100, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[120, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[140, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[160, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[180, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[200, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[220, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[240, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[260, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[280, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[300, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "e91e9561-daf0-48f8-8624-2c2e4f398e93", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "GameStarted", "game_id": "3919a972-0e76-404c-84f6-69ab042ae6a5", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "snake_length": 1, "apple_position": [20, 400], "score": 0}}
+{"event_type": "GameStarted", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "snake_length": 1, "apple_position": [380, 80], "score": 0}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[0, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[20, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[40, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[60, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[80, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[100, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[120, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[140, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[160, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[180, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[200, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[220, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[240, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[260, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[280, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[300, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[340, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[360, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[380, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[400, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[420, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[440, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[460, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[480, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[500, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[520, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[540, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[560, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[580, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[600, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[620, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[0, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[20, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[40, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[60, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[80, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[100, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[120, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[140, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[160, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[180, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[200, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
