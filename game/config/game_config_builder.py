@@ -1,5 +1,3 @@
-
-
 from .game_config import GameConfig
 
 class GameConfigBuilder:

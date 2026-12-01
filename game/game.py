@@ -2,14 +2,12 @@
 import pygame
 
 from game_system import System
-from game.View.renderers import PygameRenderer, NeonRenderer
-from game.Patterns.game_facade import GameFacade
-from game.Patterns.game_states import PlayingState
-from game.Patterns.game_loop_template import GameLoopTemplate
-
+from View.renderers import PygameRenderer, NeonRenderer
+from Patterns.game_facade import GameFacade
+from Patterns.game_states import PlayingState
+from Patterns.game_loop_template import GameLoopTemplate
 
 SPEED = 20
-
 
 class Game(GameLoopTemplate):
     """Основной класс игры."""
@@ -61,6 +59,7 @@ class Game(GameLoopTemplate):
 
                 # Снимок: восстановление.
                 if event.key == pygame.K_F9:
+                    self.facade.restore_from_event_log()
                     if self.saved_state is not None:
                         self.facade.restore_state(
                             self.saved_state

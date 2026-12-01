@@ -1,5 +1,5 @@
-from game.Model.apple import Apple
-from .game_object_factory import GameObjectCreator
+from Model.apple import Apple
+from Factory.game_object_factory import GameObjectCreator
 
 class AppleCreator(GameObjectCreator):
     """Создатель обычных яблок."""

@@ -1,13 +1,12 @@
 from random import randint
 import pygame
 
-from config.game_config_builder import GameConfigBuilder
-from config.game_conifg_director import GameConfigDirector
-from game.View.main_menu import MainMenu
+from Config.game_config_builder import GameConfigBuilder
+from Config.game_conifg_director import GameConfigDirector
+from View.main_menu import MainMenu
 from game_system import System
 from game import Game
 
-# Инициализация PyGame:
 pygame.init()
 pygame.display.set_caption('Змейка')
 

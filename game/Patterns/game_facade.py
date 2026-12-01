@@ -1,71 +1,156 @@
-
 import pygame
 
 from game_system import System
-from game.Model.snake import GRID_SIZE, Snake, SnakeSegment
-from factory.apple_factory import AppleCreator
-from game.Patterns.game_composite import GameGroup
-from factory.snake_segment_factory import SnakeSegmentFactory
-from game.Patterns.render_proxy import RenderProxy
+from Model.snake import GRID_SIZE, Snake, SnakeSegment
+from Factory.apple_factory import AppleCreator
+from Patterns.game_composite import GameGroup
+from Controller.input_adapter import InputAdapter
 
-from game.Patterns.event_handlers import create_game_event_chain
-from game.Patterns.game_mediator import GameMediator
-from game.Patterns.game_memento import GameMemento
+from Factory.snake_segment_factory import SnakeSegmentFactory
+from Patterns.render_proxy import RenderProxy
 
-from game.Patterns.game_observer import (
-    GameEventManager,
-    ScoreObserver,
-    GameLogObserver
+from event_sourcing import (
+    EventStore,
+    GameEvent,
+    EventReplayer,
+    create_game_id
 )
 
 BOARD_BACKGROUND_COLOR = (0, 0, 0)
 
 
 class GameFacade:
+    """Упрощённый интерфейс для основных игровых подсистем."""
+
     def __init__(self, config=None, renderer=None):
         self.config = config
         self.renderer = renderer
         self.system = System()
 
         self.snake = Snake(renderer)
-
         self.apple_factory = AppleCreator()
         self.apple = RenderProxy(
             self.apple_factory.factory_method(renderer)
         )
 
-        self.event_handler = create_game_event_chain(self.snake)
+        self.input_adapter = InputAdapter(self.snake)
 
-        self.event_manager = GameEventManager()
+        # Компоненты паттерна Event Sourcing.
+        self.event_store = EventStore()
+        self.game_id = create_game_id()
+        self.score = 0
 
-        self.score_observer = ScoreObserver()
-        self.log_observer = GameLogObserver()
-
-        self.event_manager.subscribe(self.score_observer)
-        self.event_manager.subscribe(self.log_observer)
-
-        self.mediator = GameMediator(
-            self.snake,
-            self.apple,
-            self.event_manager
+        # Записываем начальное состояние новой игры.
+        self._record_event(
+            "GameStarted",
+            {
+                "snake_positions": [
+                    segment.position for segment in self.snake.segments
+                ],
+                "direction": self.snake.direction,
+                "snake_length": self.snake.length,
+                "apple_position": self.apple.position,
+                "score": self.score
+            }
         )
 
-    def handle_event(self, event):
-        """Передаёт событие цепочке обработчиков."""
-        self.event_handler.handle(event)
+    def _record_event(self, event_type, data):
+        """Создаёт и сохраняет игровое событие."""
 
-    @property
-    def score(self):
-        return self.mediator.get_score()
+        event = GameEvent(
+            event_type=event_type,
+            game_id=self.game_id,
+            data=data
+        )
+        self.event_store.append(event)
+
+    def handle_event(self, event):
+        """Обрабатывает пользовательский ввод."""
+
+        if event.type != pygame.KEYDOWN:
+            return
+
+        directions = {
+            pygame.K_UP: (0, -1),
+            pygame.K_DOWN: (0, 1),
+            pygame.K_LEFT: (-1, 0),
+            pygame.K_RIGHT: (1, 0)
+        }
+
+        new_direction = directions.get(event.key)
+
+        if new_direction is None:
+            return
+
+        # Не записываем команду, если она противоположна движению.
+        if new_direction == (
+            -self.snake.direction[0],
+            -self.snake.direction[1]
+        ):
+            return
+
+        self.input_adapter.handle_event(event)
+
+        if self.snake.next_direction == new_direction:
+            self._record_event(
+                "DirectionChanged",
+                {"direction": new_direction}
+            )
 
     def update(self):
-        """Обновляет игровое состояние."""
+        """Обновляет состояние игровых объектов и записывает события."""
+
+        old_positions = [
+            segment.position for segment in self.snake.segments
+        ]
 
         self.snake.move()
 
-        # Проверяем столкновение через посредника.
+        new_positions = [
+            segment.position for segment in self.snake.segments
+        ]
+
+        movement_data = {
+            "snake_positions": new_positions,
+            "direction": self.snake.direction,
+            "next_direction": self.snake.next_direction,
+            "snake_length": self.snake.length
+        }
+
+        # Если змейка столкнулась с собой, её состояние сбрасывается.
+        if (
+            len(old_positions) > 2
+            and len(new_positions) == 1
+            and new_positions[0] == (
+                640 // 2 // GRID_SIZE * GRID_SIZE,
+                480 // 2 // GRID_SIZE * GRID_SIZE
+            )
+        ):
+            self._record_event("SnakeReset", movement_data)
+        else:
+            self._record_event("SnakeMoved", movement_data)
+
+        # Проверяем, съела ли змейка яблоко.
         if self.snake.get_head_position() == self.apple.position:
-            self.mediator.notify("snake", "ate_apple")
+            self.snake.length += 1
+            self.score += getattr(self.apple, "points", 1)
+
+            # Перемещаем яблоко в свободную клетку.
+            self.apple.randomize_position()
+
+            while self.apple.position in [
+                segment.position for segment in self.snake.segments
+            ]:
+                self.apple.randomize_position()
+
+            self._record_event(
+                "AppleEaten",
+                {
+                    "apple_position": self.apple.position,
+                    "snake_length": self.snake.length,
+                    "score": self.score
+                }
+            )
 
         # Отрисовка игрового экрана.
         self.system.screen.fill(BOARD_BACKGROUND_COLOR)
@@ -87,56 +172,28 @@ class GameFacade:
 
         pygame.display.update()
 
-    # -------------------------------
-    # Паттерн Снимок (Memento)
-    # -------------------------------
+    def restore_from_event_log(self):
+        """Восстанавливает состояние игры из журнала событий."""
 
-    def save_state(self):
-        """Создаёт снимок текущего состояния игры."""
+        events = self.event_store.get_events(self.game_id)
 
-        snake_positions = [
-            segment.position
-            for segment in self.snake.segments
-        ]
+        if not events:
+            return
 
-        return GameMemento(
-            snake_positions=snake_positions,
-            snake_length=self.snake.length,
-            direction=self.snake.direction,
-            next_direction=self.snake.next_direction,
-            apple_position=self.apple.position,
-            score=self.score
-        )
+        snapshot = EventReplayer.replay(events)
 
-    def restore_state(self, memento):
-        """Восстанавливает состояние игры из снимка."""
-
-        self.snake.length = memento.snake_length
-
-        self.snake.direction = memento.direction
-        self.snake.next_direction = memento.next_direction
+        if not snapshot.snake_positions:
+            return
 
         self.snake.segments = [
             SnakeSegment(self.snake, position)
-            for position in memento.snake_positions
+            for position in snapshot.snake_positions
         ]
 
-        self.apple._game_object.position = (
-            memento.apple_position
-        )
+        self.snake.length = snapshot.snake_length
+        self.snake.direction = snapshot.direction
+        self.snake.next_direction = snapshot.next_direction
+        self.snake.position = snapshot.snake_positions[0]
 
-        self.mediator.score = memento.score
-
-        self.mediator.score = memento.score
-
-        self.event_manager.notify(
-            "state_restored",
-            {"score": memento.score}
-        )
-
-    def set_render_strategy(self, renderer):
-        """Устанавливает новую стратегию отрисовки."""
-
-        self.renderer = renderer
-        self.snake.renderer = renderer
-        self.apple._game_object.renderer = renderer
+        self.apple._game_object.position = snapshot.apple_position
+        self.score = snapshot.score

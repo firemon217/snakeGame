@@ -1,4 +1,4 @@
-from game.Model.snake import SnakeSegmentFlyweight
+from Model.snake import SnakeSegmentFlyweight
 
 class SnakeSegmentFactory:
     """Создаёт и повторно использует общие данные сегментов."""
