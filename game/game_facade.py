@@ -12,6 +12,12 @@ from event_handlers import create_game_event_chain
 from game_mediator import GameMediator
 from game_memento import GameMemento
 
+from game_observer import (
+    GameEventManager,
+    ScoreObserver,
+    GameLogObserver
+)
+
 BOARD_BACKGROUND_COLOR = (0, 0, 0)
 
 
@@ -30,9 +36,18 @@ class GameFacade:
 
         self.event_handler = create_game_event_chain(self.snake)
 
+        self.event_manager = GameEventManager()
+
+        self.score_observer = ScoreObserver()
+        self.log_observer = GameLogObserver()
+
+        self.event_manager.subscribe(self.score_observer)
+        self.event_manager.subscribe(self.log_observer)
+
         self.mediator = GameMediator(
             self.snake,
-            self.apple
+            self.apple,
+            self.event_manager
         )
 
     def handle_event(self, event):
@@ -111,3 +126,10 @@ class GameFacade:
         )
 
         self.mediator.score = memento.score
+
+        self.mediator.score = memento.score
+
+        self.event_manager.notify(
+            "state_restored",
+            {"score": memento.score}
+        )

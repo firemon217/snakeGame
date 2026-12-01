@@ -5,6 +5,9 @@ from game_system import System
 from renderers import NeonRenderer
 from game_facade import GameFacade
 
+from game_states import PlayingState
+
+
 SPEED = 20
 
 
@@ -18,18 +21,29 @@ class Game:
             NeonRenderer()
         )
 
+        # Паттерн Состояние.
+        self.state = PlayingState()
+
+        # Сохранённый снимок игры.
         self.saved_state = None
+
+    def set_state(self, state):
+        """Изменяет текущее состояние игры."""
+        self.state = state
 
     def handle_keys(self):
         for event in pygame.event.get():
 
+            # Сохранение состояния (Memento).
             if (
                 event.type == pygame.KEYDOWN
                 and event.key == pygame.K_F5
             ):
                 self.saved_state = self.facade.save_state()
+                print("Игра сохранена.")
                 continue
 
+            # Восстановление состояния (Memento).
             if (
                 event.type == pygame.KEYDOWN
                 and event.key == pygame.K_F9
@@ -40,11 +54,14 @@ class Game:
                     )
                 continue
 
-            self.facade.handle_event(event)
+            # Передача события текущему состоянию.
+            self.state.handle_event(self, event)
 
     def update(self):
         while True:
             self.system.clock.tick(SPEED)
 
             self.handle_keys()
-            self.facade.update()
+
+            # Поведение зависит от текущего состояния.
+            self.state.update(self)
