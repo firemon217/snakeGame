@@ -133,3 +133,10 @@ class GameFacade:
             "state_restored",
             {"score": memento.score}
         )
+
+    def set_render_strategy(self, renderer):
+        """Устанавливает новую стратегию отрисовки."""
+
+        self.renderer = renderer
+        self.snake.renderer = renderer
+        self.apple._game_object.renderer = renderer

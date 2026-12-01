@@ -2,16 +2,18 @@
 import pygame
 
 from game_system import System
-from renderers import NeonRenderer
+from renderers import PygameRenderer, NeonRenderer
 from game_facade import GameFacade
-
 from game_states import PlayingState
+from game_loop_template import GameLoopTemplate
 
 
 SPEED = 20
 
 
-class Game:
+class Game(GameLoopTemplate):
+    """Основной класс игры."""
+
     def __init__(self, config=None):
         self.system = System()
         self.config = config
@@ -21,47 +23,55 @@ class Game:
             NeonRenderer()
         )
 
-        # Паттерн Состояние.
         self.state = PlayingState()
 
-        # Сохранённый снимок игры.
         self.saved_state = None
 
     def set_state(self, state):
         """Изменяет текущее состояние игры."""
         self.state = state
 
-    def handle_keys(self):
+    def change_render_strategy(self, renderer):
+        """Изменяет стратегию отрисовки."""
+        self.facade.set_render_strategy(renderer)
+
+    def tick(self):
+        self.system.clock.tick(SPEED)
+
+    def process_events(self):
         for event in pygame.event.get():
 
-            # Сохранение состояния (Memento).
-            if (
-                event.type == pygame.KEYDOWN
-                and event.key == pygame.K_F5
-            ):
-                self.saved_state = self.facade.save_state()
-                print("Игра сохранена.")
-                continue
+            if event.type == pygame.KEYDOWN:
 
-            # Восстановление состояния (Memento).
-            if (
-                event.type == pygame.KEYDOWN
-                and event.key == pygame.K_F9
-            ):
-                if self.saved_state is not None:
-                    self.facade.restore_state(
-                        self.saved_state
+                if event.key == pygame.K_F1:
+                    self.change_render_strategy(
+                        PygameRenderer()
                     )
-                continue
+                    continue
 
-            # Передача события текущему состоянию.
+                if event.key == pygame.K_F2:
+                    self.change_render_strategy(
+                        NeonRenderer()
+                    )
+                    continue
+
+                if event.key == pygame.K_F5:
+                    self.saved_state = self.facade.save_state()
+                    continue
+
+                # Снимок: восстановление.
+                if event.key == pygame.K_F9:
+                    if self.saved_state is not None:
+                        self.facade.restore_state(
+                            self.saved_state
+                        )
+                    continue
+
             self.state.handle_event(self, event)
 
+    def update_game(self):
+        self.state.update(self)
+
     def update(self):
-        while True:
-            self.system.clock.tick(SPEED)
-
-            self.handle_keys()
-
-            # Поведение зависит от текущего состояния.
-            self.state.update(self)
+        """Запуск шаблонного игрового цикла."""
+        self.run()
