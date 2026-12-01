@@ -2,14 +2,8 @@
 import pygame
 
 from game_system import System
-
 from renderers import NeonRenderer
 from game_facade import GameFacade
-
-UP = (0, -1)
-DOWN = (0, 1)
-LEFT = (-1, 0)
-RIGHT = (1, 0)
 
 SPEED = 20
 
@@ -18,11 +12,34 @@ class Game:
     def __init__(self, config=None):
         self.system = System()
         self.config = config
-        self.facade = GameFacade(config, NeonRenderer())
+
+        self.facade = GameFacade(
+            config,
+            NeonRenderer()
+        )
+
+        self.saved_state = None
 
     def handle_keys(self):
         for event in pygame.event.get():
-            # Все события передаются в цепочку ответственности.
+
+            if (
+                event.type == pygame.KEYDOWN
+                and event.key == pygame.K_F5
+            ):
+                self.saved_state = self.facade.save_state()
+                continue
+
+            if (
+                event.type == pygame.KEYDOWN
+                and event.key == pygame.K_F9
+            ):
+                if self.saved_state is not None:
+                    self.facade.restore_state(
+                        self.saved_state
+                    )
+                continue
+
             self.facade.handle_event(event)
 
     def update(self):

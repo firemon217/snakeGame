@@ -2,60 +2,59 @@
 import pygame
 
 from game_system import System
-from snake import GRID_SIZE, Snake
+from snake import GRID_SIZE, Snake, SnakeSegment
 from factory.apple_factory import AppleCreator
 from game_composite import GameGroup
-from event_handlers import create_game_event_chain
-
 from factory.snake_segment_factory import SnakeSegmentFactory
 from render_proxy import RenderProxy
+
+from event_handlers import create_game_event_chain
+from game_mediator import GameMediator
+from game_memento import GameMemento
 
 BOARD_BACKGROUND_COLOR = (0, 0, 0)
 
 
 class GameFacade:
-    """Упрощённый интерфейс для основных игровых подсистем."""
-
     def __init__(self, config=None, renderer=None):
         self.config = config
         self.renderer = renderer
         self.system = System()
 
         self.snake = Snake(renderer)
+
         self.apple_factory = AppleCreator()
         self.apple = RenderProxy(
             self.apple_factory.factory_method(renderer)
         )
 
-        # Создание цепочки ответственности.
         self.event_handler = create_game_event_chain(self.snake)
 
+        self.mediator = GameMediator(
+            self.snake,
+            self.apple
+        )
+
     def handle_event(self, event):
-        """Передаёт событие первому обработчику цепочки."""
+        """Передаёт событие цепочке обработчиков."""
         self.event_handler.handle(event)
 
+    @property
+    def score(self):
+        return self.mediator.get_score()
+
     def update(self):
-        """Обновляет состояние игровых объектов."""
+        """Обновляет игровое состояние."""
 
         self.snake.move()
 
-        # Проверка, съела ли змейка яблоко.
+        # Проверяем столкновение через посредника.
         if self.snake.get_head_position() == self.apple.position:
-            self.snake.length += 1
-
-            # Создаём новое яблоко клонированием предыдущего.
-            self.apple = self.apple.clone()
-            self.apple.randomize_position()
-
-            # Не размещаем яблоко внутри змейки.
-            while self.apple.position in [
-                segment.position for segment in self.snake.segments
-            ]:
-                self.score += self.apple.points
-                self.apple.randomize_position()
+            self.mediator.notify("snake", "ate_apple")
 
         # Отрисовка игрового экрана.
         self.system.screen.fill(BOARD_BACKGROUND_COLOR)
+
         snake_group = GameGroup()
 
         for segment in self.snake.segments:
@@ -72,3 +71,43 @@ class GameFacade:
         self.apple.draw(self.system.screen)
 
         pygame.display.update()
+
+    # -------------------------------
+    # Паттерн Снимок (Memento)
+    # -------------------------------
+
+    def save_state(self):
+        """Создаёт снимок текущего состояния игры."""
+
+        snake_positions = [
+            segment.position
+            for segment in self.snake.segments
+        ]
+
+        return GameMemento(
+            snake_positions=snake_positions,
+            snake_length=self.snake.length,
+            direction=self.snake.direction,
+            next_direction=self.snake.next_direction,
+            apple_position=self.apple.position,
+            score=self.score
+        )
+
+    def restore_state(self, memento):
+        """Восстанавливает состояние игры из снимка."""
+
+        self.snake.length = memento.snake_length
+
+        self.snake.direction = memento.direction
+        self.snake.next_direction = memento.next_direction
+
+        self.snake.segments = [
+            SnakeSegment(self.snake, position)
+            for position in memento.snake_positions
+        ]
+
+        self.apple._game_object.position = (
+            memento.apple_position
+        )
+
+        self.mediator.score = memento.score
