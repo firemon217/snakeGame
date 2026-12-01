@@ -10,6 +10,7 @@ from .game_memento import GameMemento
 
 from Factory.snake_segment_factory import SnakeSegmentFactory
 from Patterns.render_proxy import RenderProxy
+from background_tasks import ScoreTaskPool
 
 from event_sourcing import (
     EventStore,
@@ -36,6 +37,11 @@ class GameFacade:
         )
 
         self.input_adapter = InputAdapter(self.snake)
+
+        self.score_task_pool = ScoreTaskPool()
+
+        self.score = 0
+        self.best_score = self.score_task_pool.load_best_score()
 
         self.score_repository = JsonScoreRepository()
         self.score = 0
@@ -138,38 +144,13 @@ class GameFacade:
             score=self.score
         )
 
+    
     def update(self):
-        """Обновляет состояние игровых объектов и записывает события."""
+        """Обновляет игровые объекты и запускает фоновые задачи."""
 
-        old_positions = [
-            segment.position for segment in self.snake.segments
-        ]
+        self.score_task_pool.check_completed_tasks()
 
         self.snake.move()
-
-        new_positions = [
-            segment.position for segment in self.snake.segments
-        ]
-
-        movement_data = {
-            "snake_positions": new_positions,
-            "direction": self.snake.direction,
-            "next_direction": self.snake.next_direction,
-            "snake_length": self.snake.length
-        }
-
-        # Если змейка столкнулась с собой, её состояние сбрасывается.
-        if (
-            len(old_positions) > 2
-            and len(new_positions) == 1
-            and new_positions[0] == (
-                640 // 2 // GRID_SIZE * GRID_SIZE,
-                480 // 2 // GRID_SIZE * GRID_SIZE
-            )
-        ):
-            self._record_event("SnakeReset", movement_data)
-        else:
-            self._record_event("SnakeMoved", movement_data)
 
         if self.snake.get_head_position() == self.apple.position:
             self.snake.length += 1
@@ -178,7 +159,10 @@ class GameFacade:
 
             if self.score > self.best_score:
                 self.best_score = self.score
-                self.score_repository.save_best_score(self.best_score)
+
+                self.score_task_pool.save_best_score(
+                    self.best_score
+                )
 
             self.apple = self.apple.clone()
             self.apple.randomize_position()
@@ -206,3 +190,9 @@ class GameFacade:
         self.apple.draw(self.system.screen)
 
         pygame.display.update()
+
+
+    def close(self):
+        """Завершает работу пула потоков."""
+
+        self.score_task_pool.shutdown()

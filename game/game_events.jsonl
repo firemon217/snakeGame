@@ -496,3 +496,40 @@
 {"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[160, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
 {"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[180, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
 {"event_type": "SnakeMoved", "game_id": "2155a2e7-02a7-43c9-92e4-35730877e9b6", "data": {"snake_positions": [[200, 240]], "direction": [1, 0], "next_direction": null, "snake_length": 1}}
+{"event_type": "GameStarted", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"snake_positions": [[320, 240]], "direction": [1, 0], "snake_length": 1, "apple_position": [480, 240], "score": 0}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, -1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, -1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, -1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, -1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, -1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, -1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, -1]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [-1, 0]}}
+{"event_type": "DirectionChanged", "game_id": "c8228639-1f75-4cdd-8e6a-4345ae72e408", "data": {"direction": [0, 1]}}
