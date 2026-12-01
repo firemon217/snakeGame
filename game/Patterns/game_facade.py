@@ -2,17 +2,17 @@
 import pygame
 
 from game_system import System
-from snake import GRID_SIZE, Snake, SnakeSegment
+from game.Model.snake import GRID_SIZE, Snake, SnakeSegment
 from factory.apple_factory import AppleCreator
-from game_composite import GameGroup
+from game.Patterns.game_composite import GameGroup
 from factory.snake_segment_factory import SnakeSegmentFactory
-from render_proxy import RenderProxy
+from game.Patterns.render_proxy import RenderProxy
 
-from event_handlers import create_game_event_chain
-from game_mediator import GameMediator
-from game_memento import GameMemento
+from game.Patterns.event_handlers import create_game_event_chain
+from game.Patterns.game_mediator import GameMediator
+from game.Patterns.game_memento import GameMemento
 
-from game_observer import (
+from game.Patterns.game_observer import (
     GameEventManager,
     ScoreObserver,
     GameLogObserver

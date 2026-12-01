@@ -1,5 +1,5 @@
 
-from apple import Apple
+from game.Model.apple import Apple
 
 class AppleDecorator(Apple):
     """Базовый декоратор для яблока."""

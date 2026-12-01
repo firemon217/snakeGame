@@ -1,4 +1,4 @@
-from apple import Apple
+from game.Model.apple import Apple
 from .game_object_factory import GameObjectCreator
 
 class AppleCreator(GameObjectCreator):

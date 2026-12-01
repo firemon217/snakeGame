@@ -3,7 +3,7 @@ import pygame
 
 from config.game_config_builder import GameConfigBuilder
 from config.game_conifg_director import GameConfigDirector
-from main_menu import MainMenu
+from game.View.main_menu import MainMenu
 from game_system import System
 from game import Game
 

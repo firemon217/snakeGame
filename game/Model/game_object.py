@@ -1,7 +1,7 @@
 import pygame
 from typing import Optional, Tuple
 from copy import deepcopy
-from renderers import Renderer, PygameRenderer
+from game.View.renderers import Renderer, PygameRenderer
 
 GRID_SIZE = 20
 SCREEN_WIDTH, SCREEN_HEIGHT = 640, 480

@@ -1,6 +1,6 @@
 import pygame
 from random import randint
-from game_object import GameObject
+from game.Model.game_object import GameObject
 
 # Константы для размеров поля и сетки:
 SCREEN_WIDTH, SCREEN_HEIGHT = 640, 480

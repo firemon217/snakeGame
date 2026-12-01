@@ -1,6 +1,6 @@
 import pygame
-from game_composite import GameComponent
-from game_object import GameObject
+from game.Patterns.game_composite import GameComponent
+from game.Model.game_object import GameObject
 from typing import Optional, Tuple, List
 
 # Константы экрана и сетки

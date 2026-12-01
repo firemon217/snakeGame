@@ -2,7 +2,7 @@
 import pygame
 from abc import ABC, abstractmethod
 
-from input_adapter import InputAdapter
+from game.Controller.input_adapter import InputAdapter
 
 
 class EventHandler(ABC):

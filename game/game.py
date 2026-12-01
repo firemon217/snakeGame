@@ -2,10 +2,10 @@
 import pygame
 
 from game_system import System
-from renderers import PygameRenderer, NeonRenderer
-from game_facade import GameFacade
-from game_states import PlayingState
-from game_loop_template import GameLoopTemplate
+from game.View.renderers import PygameRenderer, NeonRenderer
+from game.Patterns.game_facade import GameFacade
+from game.Patterns.game_states import PlayingState
+from game.Patterns.game_loop_template import GameLoopTemplate
 
 
 SPEED = 20
